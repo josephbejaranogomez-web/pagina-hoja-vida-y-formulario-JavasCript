@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Formulario</title>
+<link rel="stylesheet" href="formulario.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Formulario de registro</h2>
+
+    <form>
+
+        <select required>
+            <option>Seleccione su tipo de documento</option>
+            <option>Cédula</option>
+            <option>Tarjeta de identidad</option>
+        </select>
+
+        <input type="text" placeholder="Ingrese su número de documento" required>
+        <input type="text" placeholder="Ingrese su nombre" required>
+        <input type="text" placeholder="Ingrese su apellido" required>
+        <input type="text" placeholder="Ingrese su dirección">
+        <input type="text" placeholder="Ingrese su teléfono fijo">
+        <input type="text" placeholder="Ingrese su teléfono celular">
+        <input type="email" placeholder="Ingrese su correo" required>
+        <input type="password" placeholder="Ingrese su contraseña" required>
+        <input type="date">
+        <input type="text" placeholder="Ingrese su hobbie">
+
+        <div class="check">
+            <input type="checkbox" required>
+            <label>Estoy de acuerdo con <span>términos y condiciones</span></label>
+        </div>
+
+        <div class="botones">
+            <button type="submit">Registrar</button>
+            <button type="reset">Limpiar</button>
+        </div>
+
+    </form>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
